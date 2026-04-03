@@ -1,0 +1,8 @@
+{
+  "name": "makebox-agents",
+  "version": "1.0.0",
+  "description": "MAKEBOX.AI landing page",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.37.0"
+  }
+}
